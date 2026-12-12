@@ -78,7 +78,8 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
-https://github.com/Sagadevan-ctrl/EXP-5---D-T-FF
+[Expt2.docx](https://github.com/user-attachments/files/36262645/Expt2.docx)
+
 
  
 # Viva-Voce Questions
